@@ -3,7 +3,9 @@
 \usepackage{fontspec}
 \usepackage{polyglossia}
 \setmainlanguage{hebrew}
-\newfontfamily\hebrewfont[Script=Hebrew]{FreeSerif}
+\IfFontExistsTF{FreeSerif}
+  {\newfontfamily\hebrewfont[Script=Hebrew]{FreeSerif}}
+  {\newfontfamily\hebrewfont[Script=Hebrew]{Times New Roman}}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.6em}
 
